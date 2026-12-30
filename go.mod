@@ -1,6 +1,6 @@
 module github.com/aliyun/aliyun-igraph-go-sdk
 
-go 1.19
+go 1.22
 
 require (
 	github.com/go-kit/kit v0.12.0
@@ -11,7 +11,7 @@ require (
 
 require (
 	github.com/BurntSushi/toml v1.2.1 // indirect
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/go-kit/log v0.2.0 // indirect
 	github.com/go-logfmt/logfmt v0.5.1 // indirect
